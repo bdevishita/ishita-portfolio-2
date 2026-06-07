@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ishita Dev — UI/UX Designer</title>
+  <link rel="stylesheet" href="style.css">
+  <!--
+    PP Writer: add your licensed font files here.
+    @font-face { font-family: 'PPWriter'; src: url('fonts/PPWriter-Regular.woff2'); font-weight: 400; }
+    @font-face { font-family: 'PPWriter'; src: url('fonts/PPWriter-Italic.woff2'); font-style: italic; }
+    Until then, Playfair Display is used as a visual stand-in.
+  -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- LOADER -->
+  <!-- sections/loader.html -->
+  <div id="loader">
+    <span id="word-el">Hello</span>
+  </div>
+
+  <!-- MAIN -->
+  <div id="main">
+
+    <!-- NAV → sections/nav.html -->
+    <!-- COMMENTED OUT: NAV section
+    <nav>
+      <a href="#" class="nav-logo">
+        <span class="logo-badge">ID</span>
+        Ishita Dev
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact" class="nav-cta">Get in touch</a></li>
+      </ul>
+    </nav>
+    END NAV -->
+
+    <!-- HERO → sections/hero.html -->
+    <!-- COMMENTED OUT: HERO section
+    <div class="hero">
+      <div class="hero-body">
+        <div class="hero-meta">
+          <span class="hero-tag">UI/UX Designer</span>
+          <span class="dot-sep">·</span>
+          <div class="avail">
+            <span class="avail-dot"></span>
+            Available for projects
+          </div>
+        </div>
+        <h1 class="hero-title">
+          I design<br>
+          <span class="light">&amp;</span> craft<br>
+          experiences
+        </h1>
+        <p class="hero-sub">
+          Founding Designer at Cekura AI (YC F24).<br>
+          Obsessed with dismantling complexity —<br>
+          making products that feel as good as they work.
+        </p>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-num">2+</span>
+            <span class="stat-label">Years Experience</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num">6</span>
+            <span class="stat-label">Companies</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num">YC</span>
+            <span class="stat-label">Founding Designer</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-footer">
+        <div class="footer-skills">
+          <span class="skill-tag">UX Research</span>
+          <span class="skill-tag">Product Design</span>
+          <span class="skill-tag">Brand Identity</span>
+          <span class="skill-tag">3D &amp; Motion</span>
+        </div>
+        <div class="scroll-hint">
+          <span class="scroll-line"></span>
+          Scroll to explore
+        </div>
+      </div>
+    </div>
+    END HERO -->
+
+    <!-- ABOUT → sections/about.html -->
+    <section id="about">
+      <div class="about-toggle-wrap">
+        <button class="about-toggle active" data-view="story">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="15" y2="18"/></svg>
+          Story
+        </button>
+        <button class="about-toggle" data-view="tldr">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="16" y2="12"/><line x1="3" y1="18" x2="12" y2="18"/><line x1="17" y1="15" x2="22" y2="20"/><line x1="22" y1="15" x2="17" y2="20"/></svg>
+          TL;DR
+        </button>
+        <button class="about-toggle" data-view="timeline">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          Timeline
+        </button>
+      </div>
+
+      <!-- STORY -->
+      <div class="about-view" id="view-story">
+        <div class="story-body">
+          <p>I was never the kid who copied what was on the board.</p>
+          <p>Not out of rebellion — I just always thought there was a more interesting answer somewhere nearby. Usually out a window. Usually in something everyone else had already walked past.</p>
+          <p>That instinct followed me everywhere. Into classrooms, into sketchbooks, into Figma files at 2am. The details nobody asked me to notice — I noticed them anyway. The interaction nobody said was broken — I felt it was. The product that worked perfectly fine — I knew it could make someone feel something, if only someone cared enough to try.</p>
+          <p><span class="story-highlight">Design</span> gave that instinct a job.</p>
+          <p>Five internships. One founding role. Each one taught me something different about what "caring enough" actually looks like in practice. At some point, <span class="story-highlight">Y Combinator</span> called. <span class="story-highlight">Cekura AI.</span> <span class="story-highlight">Founding Product Designer.</span> The biggest canvas I'd ever been handed.</p>
+          <p>I'm still that kid. Still finding the more interesting answer. Still looking slightly to the left of where everyone else is looking.</p>
+        </div>
+      </div>
+
+      <!-- TL;DR -->
+      <div class="about-view hidden" id="view-tldr">
+        <div class="tldr-body">
+          <p class="tldr-line"><span class="struck">I was never the kid who copied what was on the board.</span></p>
+          <p class="tldr-line"><span class="struck">Not out of rebellion —</span> I just always thought there was a more interesting answer somewhere nearby. <span class="struck">Usually out a window. Usually in something everyone else had already walked past.</span></p>
+          <p class="tldr-line"><span class="struck">That instinct followed me everywhere. Into classrooms, into sketchbooks, into Figma files at 2am.</span> The details nobody asked me to notice — I noticed them anyway. <span class="struck">The interaction nobody said was broken — I felt it was.</span> The product that worked perfectly fine — I knew it could make someone feel something, if only someone cared enough to try.</p>
+          <p class="tldr-line"><span class="tldr-highlight">Design</span> gave that instinct a job.</p>
+          <p class="tldr-line"><span class="struck">Five internships. One founding role. Each one taught me something different about what "caring enough" actually looks like in practice.</span> At some point, <span class="tldr-highlight">Y Combinator</span> called. <span class="tldr-highlight">Cekura AI.</span> <span class="tldr-highlight">Founding Product Designer.</span> <span class="struck">The biggest canvas I'd ever been handed.</span></p>
+          <p class="tldr-line"><span class="struck">I'm still that kid.</span> Still finding the more interesting answer. Still looking slightly to the left of where everyone else is looking.</p>
+        </div>
+      </div>
+
+      <!-- TIMELINE -->
+      <div class="about-view hidden" id="view-timeline">
+        <div class="timeline-scroll-wrap" id="tl-scroll">
+          <div class="timeline-body">
+            <div class="tl-item">
+              <div class="tl-year">Childhood</div>
+              <div class="tl-dot"></div>
+              <div class="tl-content">
+                <div class="tl-title">The First Design Decision</div>
+                <div class="tl-desc">While everyone drew the same thing from imagination, I looked out the window and drew what I actually saw. Different answer. Full marks. The habit never left.</div>
+              </div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-year">2020</div>
+              <div class="tl-dot"></div>
+              <div class="tl-content">
+                <div class="tl-title">UP Institute of Design</div>
+                <div class="tl-desc">Enrolled in B.Des — UX Design. Finally had a language for everything I'd been feeling for years.</div>
+              </div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-year">2021</div>
+              <div class="tl-dot"></div>
+              <div class="tl-content">
+                <div class="tl-title">ASY · Graphic Designer</div>
+                <div class="tl-desc">First industry role during college. Visual materials, social media content, brand identity. Learning that design lives far beyond any screen.</div>
+              </div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-year">2022</div>
+              <div class="tl-dot"></div>
+              <div class="tl-content">
+                <div class="tl-title">Braynix · Flecks Labs</div>
+                <div class="tl-desc">Braynix — designed Festa (event management) and Pawzsible (pet care) across mobile, web and tablet. Flecks Labs — company logo and a goods transportation app, owned end to end.</div>
+              </div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-year">2023</div>
+              <div class="tl-dot"></div>
+              <div class="tl-content">
+                <div class="tl-title">VS Energy · Drrute · Recognition</div>
+                <div class="tl-desc">Exhibition designs and full platforms. Filed a Toy Design Patent (IPR). Won the Plexus Designathon at Amity School of Design. Graduated with a B.Des in UX.</div>
+              </div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-year">2024</div>
+              <div class="tl-dot active"></div>
+              <div class="tl-content">
+                <div class="tl-title">Cekura AI — Y Combinator F24 · Founding Product Designer</div>
+                <div class="tl-desc">Joined when it was just an idea and a lot of faith. Shaped the product, the brand, and the pitch that got us into Y Combinator. Still here. Still building.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK → sections/work.html -->
+    <!-- COMMENTED OUT: WORK section
+    <section id="work">
+      <div class="section-label">Selected Works</div>
+      <div class="work-grid">
+        <a href="https://www.behance.net/devishita" target="_blank" class="work-card">
+          <div class="work-card-top"><span class="work-type">Educational App · UI/UX Design</span><span class="work-arrow">↗</span></div>
+          <div class="work-title">Carience: Passion &amp; Profession</div>
+          <div class="work-desc">An educational application built to help people pursue their passions while maintaining a balance with their profession.</div>
+          <span class="work-tag">Behance ↗</span>
+        </a>
+        <a href="https://www.behance.net/gallery/220400111/Coweb-a-Collaborative-community-platform" target="_blank" class="work-card">
+          <div class="work-card-top"><span class="work-type">Platform · UX Design</span><span class="work-arrow">↗</span></div>
+          <div class="work-title">Coweb: Collaborative Community</div>
+          <div class="work-desc">A collaborative community platform aiming to connect and empower creatives. Extensively usability tested.</div>
+          <span class="work-tag">Behance ↗</span>
+        </a>
+        <a href="https://www.behance.net/gallery/220375755/Wet-Waste-Management" target="_blank" class="work-card">
+          <div class="work-card-top"><span class="work-type">Sustainability Initiative</span><span class="work-arrow">↗</span></div>
+          <div class="work-title">Wet Waste Management</div>
+          <div class="work-desc">Sustainable end-to-end wet waste management product design — from research to final system.</div>
+          <span class="work-tag">Behance ↗</span>
+        </a>
+        <a href="https://www.behance.net/gallery/191860583/UHV-Chatbot" target="_blank" class="work-card">
+          <div class="work-card-top"><span class="work-type">AI · Conversational Interface</span><span class="work-arrow">↗</span></div>
+          <div class="work-title">UHV Chatbot</div>
+          <div class="work-desc">An intuitive conversational AI interface designed to help users interact efficiently with complex information.</div>
+          <span class="work-tag">Behance ↗</span>
+        </a>
+        <a href="https://www.behance.net/gallery/199117669/Helmet-Concept-Design" target="_blank" class="work-card">
+          <div class="work-card-top"><span class="work-type">Product Design</span><span class="work-arrow">↗</span></div>
+          <div class="work-title">Biomimicry &amp; Helmet Concept</div>
+          <div class="work-desc">Industrial product design exploring biomimicry principles applied to safety gear.</div>
+          <span class="work-tag">Behance ↗</span>
+        </a>
+        <a href="https://www.behance.net/gallery/145771941/Redesigning-Pinterest-Interface" target="_blank" class="work-card">
+          <div class="work-card-top"><span class="work-type">UI Redesign · Concept</span><span class="work-arrow">↗</span></div>
+          <div class="work-title">Pinterest Redesign</div>
+          <div class="work-desc">A comprehensive interface redesign of Pinterest focused on modern aesthetics and improved usability.</div>
+          <span class="work-tag">Behance ↗</span>
+        </a>
+      </div>
+    </section>
+    END WORK -->
+
+    <!-- EXPERIENCE → sections/experience.html -->
+    <!-- COMMENTED OUT: EXPERIENCE section
+    <section id="experience">
+      <div class="section-label">Experience</div>
+      <div class="exp-list">
+        <div class="exp-item"><div class="exp-date">08.2024 — Present</div><div class="exp-right"><div class="exp-company">Cekura AI (YC F24)</div><div class="exp-role">UI/UX Designer · Founding</div><div class="exp-desc">Led the design of product interfaces, improving usability and user experience while collaborating with developers. As the founding designer, played a key role in the company's selection for Y Combinator and drove design innovation across the platform.</div></div></div>
+        <div class="exp-item"><div class="exp-date">07.2023 — 10.2023</div><div class="exp-right"><div class="exp-company">Drrute</div><div class="exp-role">UI/UX Designer</div><div class="exp-desc">Led end-to-end creation of Glocal Opportunities, a comprehensive study abroad platform, and Keystone, a sustainable waste-to-green coal initiative. Designed personalized portfolios for employees.</div></div></div>
+        <div class="exp-item"><div class="exp-date">01.2023 — 06.2023</div><div class="exp-right"><div class="exp-company">VS Energy</div><div class="exp-role">UI/UX Designer</div><div class="exp-desc">Proficiently designed websites, brochures, and pamphlets. Collaborated with a team to create compelling display and space designs for project showcases at exhibitions.</div></div></div>
+        <div class="exp-item"><div class="exp-date">10.2022 — 11.2022</div><div class="exp-right"><div class="exp-company">Flecks Labs</div><div class="exp-role">UI/UX Designer</div><div class="exp-desc">Crafted a distinctive company logo and pioneered the user interface design for an innovative goods transportation app — Shippers and Truckers.</div></div></div>
+        <div class="exp-item"><div class="exp-date">08.2022 — 11.2022</div><div class="exp-right"><div class="exp-company">Braynix</div><div class="exp-role">UI/UX Designer</div><div class="exp-desc">Conducted research and led the design for the event management app Festa, and the pet care app Pawzsible — across mobile, web, and tablet platforms.</div></div></div>
+        <div class="exp-item"><div class="exp-date">09.2021 — 11.2021</div><div class="exp-right"><div class="exp-company">ASY</div><div class="exp-role">Graphic Designer</div><div class="exp-desc">Created visually engaging materials for online and offline platforms — promotional materials, social media content, and cohesive branding.</div></div></div>
+      </div>
+    </section>
+    END EXPERIENCE -->
+
+    <!-- SKILLS → sections/skills.html -->
+    <!-- COMMENTED OUT: SKILLS section
+    <section id="skills">
+      <div class="section-label">Skills &amp; Arsenal</div>
+      <div class="skills-grid">
+        <div class="skill-col"><div class="skill-col-title">UX Design</div><div class="skill-list"><span class="skill-item">User Research</span><span class="skill-item">Information Architecture</span><span class="skill-item">Rapid Prototyping</span><span class="skill-item">Wireframes</span><span class="skill-item">Usability Testing</span><span class="skill-item">Storyboarding</span><span class="skill-item">Affinity Diagram</span><span class="skill-item">User Flow</span><span class="skill-item">Journey Mapping</span></div></div>
+        <div class="skill-col"><div class="skill-col-title">Product</div><div class="skill-list"><span class="skill-item">Design Sprints</span><span class="skill-item">Product Thinking</span><span class="skill-item">Data Analysis</span><span class="skill-item">SCAMPER</span><span class="skill-item">A/B Testing</span><span class="skill-item">SWOT Analysis</span></div></div>
+        <div class="skill-col"><div class="skill-col-title">Visual Design</div><div class="skill-list"><span class="skill-item">Typography</span><span class="skill-item">Layout &amp; Grid</span><span class="skill-item">Color Theory</span><span class="skill-item">Logo Design</span><span class="skill-item">Brand Identity</span><span class="skill-item">Micro-interactions</span><span class="skill-item">Responsive Design</span><span class="skill-item">Mockups</span></div></div>
+        <div class="skill-col"><div class="skill-col-title">Tools</div><div class="skill-list"><span class="skill-item">Figma / Figjam</span><span class="skill-item">Adobe Photoshop</span><span class="skill-item">Adobe Illustrator</span><span class="skill-item">Adobe InDesign</span><span class="skill-item">Spline</span><span class="skill-item">Dora</span><span class="skill-item">Fusion 360</span><span class="skill-item">Procreate</span><span class="skill-item">Notion</span></div></div>
+      </div>
+    </section>
+    END SKILLS -->
+
+    <!-- CONTACT → sections/contact.html -->
+    <!-- COMMENTED OUT: CONTACT section
+    <div class="contact-section" id="contact">
+      <div class="contact-marquee-wrap">
+        <div class="contact-marquee">
+          <span>Let's talk ideas</span><span class="sep"> · </span>
+          <span>Let's talk ideas</span><span class="sep"> · </span>
+          <span>Let's talk ideas</span><span class="sep"> · </span>
+          <span>Let's talk ideas</span><span class="sep"> · </span>
+          <span>Let's talk ideas</span><span class="sep"> · </span>
+          <span>Let's talk ideas</span><span class="sep"> · </span>
+          <span>Let's talk ideas</span><span class="sep"> · </span>
+          <span>Let's talk ideas</span><span class="sep"> · </span>
+        </div>
+      </div>
+      <div class="contact-body">
+        <h2 class="contact-heading">Got a project<br>in mind?<br>Let's build it.</h2>
+        <div class="contact-links">
+          <a href="mailto:b.devishita@gmail.com" class="contact-link"><div><div class="contact-link-label">Email</div><div class="contact-link-val">b.devishita@gmail.com</div></div><span class="contact-link-arrow">↗</span></a>
+          <a href="https://linkedin.com/in/ishita-dev" target="_blank" class="contact-link"><div><div class="contact-link-label">LinkedIn</div><div class="contact-link-val">linkedin.com/in/ishita-dev</div></div><span class="contact-link-arrow">↗</span></a>
+          <a href="https://behance.net/devishita" target="_blank" class="contact-link"><div><div class="contact-link-label">Behance</div><div class="contact-link-val">behance.net/devishita</div></div><span class="contact-link-arrow">↗</span></a>
+          <a href="https://dribbble.com/b_ishita" target="_blank" class="contact-link"><div><div class="contact-link-label">Dribbble</div><div class="contact-link-val">dribbble.com/b_ishita</div></div><span class="contact-link-arrow">↗</span></a>
+        </div>
+      </div>
+    </div>
+    END CONTACT -->
+
+    <!-- FOOTER → sections/footer.html -->
+    <!-- COMMENTED OUT: FOOTER section
+    <footer class="site-footer">
+      <span>© 2026 Ishita Dev</span>
+      <div class="footer-socials">
+        <a href="https://behance.net/devishita" target="_blank">Behance</a>
+        <a href="https://dribbble.com/b_ishita" target="_blank">Dribbble</a>
+        <a href="https://linkedin.com/in/ishita-dev" target="_blank">LinkedIn</a>
+      </div>
+    </footer>
+    END FOOTER -->
+
+  </div><!-- end #main -->
+
+  <script src="main.js"></script>
+</body>
+</html>
